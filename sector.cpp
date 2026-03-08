@@ -4,8 +4,6 @@
 int main() {
 	setlocale(LC_ALL, "RUSSIAN");
 	int rows{ 0 }; int columns{ 0 };
-	
-
 	std::ifstream file("in.txt");
 	if (file.is_open()) {
 		file >> rows >> columns;
